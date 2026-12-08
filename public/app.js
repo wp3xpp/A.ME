@@ -1,111 +1,141 @@
 (() => {
   const dict = {
     en: {
-      navFeatures: "Features",
-      navQuickStart: "Quick Start",
+      navFeatures: "Capabilities",
+      navCompare: "Why A.ME",
       navDownload: "Download",
       navChangelog: "Changelog",
       navGetApp: "Download",
-      heroPillText: "Available for macOS · Live auto-updates via amesh.dev",
-      heroTitle: 'One Workspace.<br /><span class="accent">Every Machine. Every Agent.</span>',
-      heroSub: "A.ME unites Antigravity, Codex, and Claude Code across your MacBook, Mac mini, and Linux hosts — with quota-aware scheduling, visual Work-Cell swarms, and always-on resident bots.",
-      heroDownloadMac: "Download for macOS (Apple Silicon)",
-      heroChangelog: "View Changelog",
-      heroAllPlatforms: "All platforms & checksums",
-      tabSwarm: "Swarm Topology",
-      tabQuota: "Quota Routing",
-      tabBots: "Resident Bots",
+      heroBadgeText: "macOS Apple Silicon · Edge auto-updates live",
+      heroTitle: 'Turn every machine you own<br /><span class="hero-title-muted">into one coding agent swarm.</span>',
+      heroSub: "A.ME unites Antigravity, Codex, and Claude Code across your MacBook, Mac mini, and Linux servers — with live quota routing, isolated Work-Cell swarms, and zero-interruption background nodes.",
+      heroDownloadCta: "Download for macOS",
+      heroSecondaryCta: "Release Notes",
+      ecoLabel: "Works natively with",
       mockBotsLabel: "Resident Bots",
       mockProjectsLabel: "Projects",
-      mockSwarmTitle: "Zero-Downtime API v3 Migration (3/4 Waves Done)",
-      featuresEyebrow: "Built for Multi-Machine Workflows",
-      featuresTitle: "Everything your coding agents need to work as a team",
-      featuresSub: "Stop juggling terminal tabs, SSH windows, and rate-limited accounts. A.ME turns every machine you own into one coordinated agent mesh.",
-      feat1Title: "Cross-Machine, Multi-Engine Pool",
-      feat1Body: "Pair your MacBook, Mac mini, and Linux servers over LAN or Tailscale. Schedule Antigravity, Codex, and Claude Code automatically based on live model-group quota headroom and slot availability.",
-      feat2Title: "Work-Cell Swarm Collaboration",
-      feat2Body: "Spawn a coordinator that delegates waves of parallel workers in isolated Git worktrees. Track real-time A2A message flow, hexagonal topology, Boss progress, and inline Mermaid architecture diagrams.",
-      feat3Title: "Resident Bots & Detached Sidecar",
-      feat3Body: "Keep specialized ops and review bots running 24/7 with cron schedules. The local node runs detached from the UI so you can close or auto-update A.ME without killing active agent turns.",
-      feat4Title: "Zero-Friction CLI & Skill Sync",
-      feat4Body: "A.ME automatically installs and updates the bundled mesh CLI and AgentMesh Skill, letting external Antigravity, Codex, and Claude Code sessions discover and invoke your cluster natively.",
-      qsEyebrow: "Up and Running in 60 Seconds",
-      qsTitle: "Start locally, scale to every machine you own",
-      qs1Title: "Install A.ME Desktop",
-      qs1Body: "Drag A.ME.app into Applications. It automatically discovers your logged-in Antigravity, Codex, and Claude Code engines.",
-      qs2Title: "Pair a Second Machine",
-      qs2Body: "Click “Pair Node” in Cluster Hub to generate a one-time join command for your Mac mini or Linux workstation.",
-      qs3Title: "Dispatch Parallel Tasks",
-      qs3Body: "Pick a project, start a Coordinator or Resident Bot, and let A.ME route work across nodes and engines automatically.",
-      dlEyebrow: "Downloads",
-      dlTitle: "Get the latest release of A.ME",
-      dlSub: "All packages include SHA-256 verification and automatic in-app updates.",
+      stage0Title: "API v3 Migration · 4 parallel worktrees",
+      story0: "Work-Cell Swarm",
+      story1: "Quota-Aware Routing",
+      story2: "24/7 Resident Bots",
+      story3: "Zero-Downtime Sidecar",
+      capEyebrow: "Architecture & Capabilities",
+      capTitle: "Engineered for real multi-machine agent fleets",
+      capSub: "Every subsystem is designed around long-running autonomous work: quota headroom, isolated worktrees, live coordination, and zero dropped turns.",
+      b1Title: "Cross-Machine, Quota-Aware Placement",
+      b1Body: "Connect your MacBook, always-on Mac mini, and Linux boxes in seconds. A.ME continuously probes model-group quotas across Antigravity, Codex, and Claude Code — automatically routing every new worker to the node with the highest headroom and cached repo.",
+      b2Title: "Work-Cell Swarms & Git Worktrees",
+      b2Body: "Every spawned worker gets its own clean Git worktree and branch — zero file collisions. Watch live hexagonal cell topology, message boards, and rendered Mermaid diagrams as tasks finish.",
+      b2Caption: "Orphan worktrees are garbage-collected automatically after merge.",
+      b3Title: "Detached Node & Resident Bots",
+      b3Body: "Your local mesh node runs detached with an automatic restart watchdog. Quit the UI or apply an update anytime without aborting long-running turns, while cron bots guard your repos 24/7.",
+      b4Title: "Native mesh CLI & External Skill Sync",
+      b4Body: "A.ME automatically installs and syncs the mesh CLI and AgentMesh Skill into Antigravity, Codex, and Claude Code — so even external terminal sessions can discover nodes, spawn remote workers, and exchange A2A messages.",
+      cmpEyebrow: "Why Switch",
+      cmpTitle: "Built for when one machine and one terminal stop scaling",
+      cmpBeforeTitle: "Single-machine workflow",
+      cmpAfterTitle: "With A.ME",
+      cmpB1: "One laptop runs hot juggling 5 parallel builds and tests",
+      cmpB2: "Hit a 5-hour rate limit on one account and stall completely",
+      cmpB3: "Context-switch across scattered SSH windows and terminal tabs",
+      cmpB4: "Restarting or updating your IDE kills in-flight autonomous tasks",
+      cmpA1: "Offload heavy waves to your Mac mini or Linux box while your laptop stays quiet",
+      cmpA2: "Automatic routing across Antigravity, Codex, and Claude accounts by live headroom",
+      cmpA3: "One unified Work-Cell swarm view with A2A message board, approvals, and diffs",
+      cmpA4: "Detached background node keeps every running agent alive across UI restarts",
+      dlEyebrow: "Download A.ME",
+      dlTitle: "Ready for macOS Apple Silicon",
+      dlSub: "macOS 13+ (M1 / M2 / M3 / M4) · SHA-256 verified · Built-in atomic updates via amesh.dev.",
       downloadDmg: "Download .dmg",
-      downloadZip: "Download .zip",
-      viewReleases: "View Releases",
-      feedTitle: "Official Auto-Update Feed",
-      feedSub: "Served globally over Cloudflare Edge with SHA-256 integrity verification. Self-hosted teams can also mirror directly to their Control Plane.",
+      downloadZip: "Archive (.zip)",
+      dlVerifyToggle: "First-launch tip & SHA-256 checksum",
+      dlGatekeeperNote: "If macOS Gatekeeper prompts on this preview build, run once after moving A.ME.app to Applications:",
+      feedTitle: "Dual-Feed Auto-Updates",
+      feedSub: "Clients receive verified updates over Cloudflare Edge by default, or switch in one click to your self-hosted Control Plane for air-gapped LAN clusters.",
+      viewChangelog: "View full changelog",
+      roadmapNote: "macOS Intel, Linux (AppImage / .deb), and Windows installers are tracked on our release pipeline.",
+      roadmapLink: "Check latest builds →",
+      finalTitle: "Give your coding agents a real mesh.",
+      finalSub: "Start on one Mac in 60 seconds, then pair every spare machine you own.",
       copy: "Copy",
       copied: "Copied",
       clEyebrow: "Release History",
       clTitle: "Changelog",
-      clSub: "Every A.ME desktop release, verified checksum, and direct download link.",
+      clSub: "Every A.ME desktop release, verified checksum, and direct edge download.",
       clLoading: "Loading releases…",
       clEmpty: "No releases published yet.",
     },
     zh: {
-      navFeatures: "核心亮点",
-      navQuickStart: "快速上手",
+      navFeatures: "核心能力",
+      navCompare: "为什么用 A.ME",
       navDownload: "下载",
       navChangelog: "更新日志",
       navGetApp: "下载客户端",
-      heroPillText: "支持 macOS · 通过 amesh.dev 全球边缘自动更新",
-      heroTitle: '一个工作台。<br /><span class="accent">调度每台机器上的每个 Agent。</span>',
-      heroSub: "A.ME 将 MacBook、Mac mini 与 Linux 主机上的 Antigravity、Codex、Claude Code 织成一张算力网——按实时模型额度自动调度，可视化工作细胞蜂群协作，常驻 Bot 全天候待命。",
-      heroDownloadMac: "下载 macOS 版 (Apple Silicon)",
-      heroChangelog: "查看更新日志",
-      heroAllPlatforms: "全部平台与校验值",
-      tabSwarm: "工作细胞蜂群",
-      tabQuota: "跨机额度调度",
-      tabBots: "常驻运维 Bot",
+      heroBadgeText: "macOS Apple Silicon · 边缘自动更新已就绪",
+      heroTitle: '把你手头的每台电脑，<br /><span class="hero-title-muted">织成一支 AI 编程蜂群。</span>',
+      heroSub: "A.ME 将 MacBook、Mac mini 与 Linux 主机上的 Antigravity、Codex、Claude Code 连成统一算力网——按实时模型额度自动调度、独立 Git worktree 蜂群并行、脱离界面的后台节点零中断运行。",
+      heroDownloadCta: "下载 macOS 版",
+      heroSecondaryCta: "查看更新日志",
+      ecoLabel: "原生协同生态",
       mockBotsLabel: "常驻 BOTS",
       mockProjectsLabel: "项目",
-      mockSwarmTitle: "API v3 零停机迁移（已完成 3/4 波次）",
-      featuresEyebrow: "为多机并行研发而生",
-      featuresTitle: "让你的所有编程 Agent 像一支协作团队一样工作",
-      featuresSub: "告别零散终端、反复 SSH 与单账号限流。A.ME 把你手头的每一台电脑与服务器连成统一的 Agent 算力网格。",
-      feat1Title: "跨机多引擎算力池",
-      feat1Body: "通过局域网或 Tailscale 秒级接入 MacBook、Mac mini 与 Linux 服务器。自动按实时模型组剩余额度与并发槽位，智能路由 Antigravity、Codex 与 Claude Code。",
-      feat2Title: "工作细胞蜂群协作视图",
-      feat2Body: "由派活协调器在独立 Git worktree 中并行拉起多波 Worker，实时可视化六边形工作细胞拓扑、A2A 消息流、总进度血条与内联 Mermaid 架构图。",
-      feat3Title: "常驻 Bot 与脱离界面的后台节点",
-      feat3Body: "通过 Cron 定时巡检与常驻运维 Bot 实现 24/7 值守。本机节点与桌面界面解耦运行，随时关闭或热更新客户端也不会中断正在执行的任务。",
-      feat4Title: "零配置 CLI 与 Skill 自动同步",
-      feat4Body: "启动即自动维护内置 mesh 命令行与 Skill，让外部 Antigravity、Codex 与 Claude Code 会话也能原生发现并跨机调用你的集群。",
-      qsEyebrow: "60 秒上手",
-      qsTitle: "从本机起步，随时扩展到你的每一台设备",
-      qs1Title: "安装 A.ME 桌面客户端",
-      qs1Body: "将 A.ME.app 拖入「应用程序」即可使用，启动自动探测本机已登录的 Antigravity、Codex 与 Claude Code 引擎。",
-      qs2Title: "配对第二台机器",
-      qs2Body: "在「集群工作台」点击配对节点，复制一次性命令到你的 Mac mini 或 Linux 服务器即可秒级入网。",
-      qs3Title: "派发并行任务",
-      qs3Body: "选择项目，启动派活协调器或常驻 Bot，交由 A.ME 按额度与代码缓存自动跨机编排交付。",
-      dlEyebrow: "下载中心",
-      dlTitle: "获取最新版 A.ME",
-      dlSub: "所有安装包均提供 SHA-256 完整性校验，并内置客户端一键自动更新。",
+      stage0Title: "API v3 零停机迁移 · 4 个并行 Worktree",
+      story0: "工作细胞蜂群",
+      story1: "实时额度路由",
+      story2: "24/7 常驻 Bot",
+      story3: "零中断后台节点",
+      capEyebrow: "架构与核心能力",
+      capTitle: "为真实的多机 Agent 舰队而生",
+      capSub: "每一个子系统都围绕长时自主开发打磨：实时配额余量、隔离工作树、实时协同消息与零中断热更新。",
+      b1Title: "跨机多引擎，按实时额度自动落点",
+      b1Body: "秒级接入你的 MacBook、常驻 Mac mini 与 Linux 服务器。A.ME 持续探测 Antigravity、Codex 与 Claude Code 的模型组剩余额度，自动把新任务路由到余量最足、已有代码缓存的节点。",
+      b2Title: "工作细胞蜂群 & 独立 Git Worktree",
+      b2Body: "每个并行 Worker 自动分配干净的独立 worktree 与分支，彻底告别代码冲突。通过六边形工作细胞拓扑、实时消息板与内联 Mermaid 架构图一眼掌握全局进度。",
+      b2Caption: "任务合并归档后，孤立 worktree 会自动清理回收。",
+      b3Title: "脱离界面的后台节点 & 常驻 Bot",
+      b3Body: "本机节点独立于桌面界面运行并自带守护看门狗——随时退出客户端或重启更新，都不会打断正在执行的 Agent；同时支持 Cron 定时常驻巡检 Bot。",
+      b4Title: "原生 mesh 命令行 & Skill 自动同步",
+      b4Body: "启动即自动安装并同步内置 mesh CLI 与 AgentMesh Skill 到 Antigravity、Codex 与 Claude Code，让你在外部终端会话里也能原生发现集群、跨机拉起 Worker 与收发 A2A 消息。",
+      cmpEyebrow: "为什么切换",
+      cmpTitle: "当一台电脑、一个终端窗口开始不够用时",
+      cmpBeforeTitle: "传统单机模式",
+      cmpAfterTitle: "使用 A.ME",
+      cmpB1: "一台笔记本同时跑 5 个构建与测试，风扇起飞卡顿",
+      cmpB2: "单个账号撞到 5 小时限流，整条研发流水线干等",
+      cmpB3: "在七八个 SSH 与终端窗口之间反复切换找进度",
+      cmpB4: "重启或升级客户端，跑了一半的长任务直接中断",
+      cmpA1: "重活交给常驻 Mac mini / Linux 节点，笔记本保持安静流畅",
+      cmpA2: "Antigravity、Codex、Claude 多机多账号按剩余额度自动分流",
+      cmpA3: "一屏工作细胞蜂群、消息板、审批收件箱与代码变更总览",
+      cmpA4: "后台节点与桌面 UI 解耦，关闭窗口或热更新 0 中断",
+      dlEyebrow: "下载 A.ME",
+      dlTitle: "现已支持 macOS Apple Silicon",
+      dlSub: "macOS 13+ (M1 / M2 / M3 / M4) · SHA-256 完整性校验 · 通过 amesh.dev 自动原子更新。",
       downloadDmg: "下载 .dmg 安装包",
-      downloadZip: "下载 .zip 更新包",
-      viewReleases: "查看全部版本",
-      feedTitle: "官方自动更新源",
-      feedSub: "通过 Cloudflare 全球边缘节点分发并进行 SHA-256 校验；自建团队也可在客户端设置中一键切换为控制平面更新源。",
+      downloadZip: "下载 .zip 归档",
+      dlVerifyToggle: "首次打开提示与 SHA-256 校验值",
+      dlGatekeeperNote: "预览版暂未接入 Apple 公证；拖入「应用程序」后如遇系统提示，执行一次即可：",
+      feedTitle: "双源自动更新",
+      feedSub: "默认走 Cloudflare 全球边缘加速与 SHA-256 校验；自建团队也可在客户端设置里一键切到当前控制平面内网分发。",
+      viewChangelog: "查看完整更新日志",
+      roadmapNote: "macOS Intel、Linux（AppImage / .deb）与 Windows 安装包将随多架构 CI 陆续发布。",
+      roadmapLink: "查看全部版本 →",
+      finalTitle: "给你的编程 Agent 一张真正的算力网。",
+      finalSub: "60 秒在单台 Mac 上跑起来，再把闲置机器逐台接入。",
       copy: "复制",
       copied: "已复制",
       clEyebrow: "版本历史",
       clTitle: "更新日志",
-      clSub: "A.ME 桌面端所有正式版本的更新内容、直链下载与完整性校验信息。",
+      clSub: "A.ME 桌面端所有版本的更新记录、校验值与边缘直链下载。",
       clLoading: "正在加载版本列表…",
       clEmpty: "暂未发布版本。",
     },
+  };
+
+  const cliSamples = {
+    discover: `<span class="cli-prompt">$</span> <span class="cli-key">mesh discover --json</span>\n{\n  "scheduling_hint": "<span class="cli-ok">Mac mini has highest Codex (88%) &amp; AGY (96%) headroom</span>",\n  "nodes": [\n    { "name": "Mac mini", "status": "online", "slots": "2/10" },\n    { "name": "MacBook",  "status": "online", "slots": "1/10", "sharing": "collab_only" }\n  ]\n}`,
+    spawn: `<span class="cli-prompt">$</span> <span class="cli-key">mesh spawn --engine codex --project acme-core --task "Add retry backoff"</span>\n<span class="cli-ok">✓</span> Placed on <strong>Mac mini</strong> (headroom +14%, repo cached)\n  agent_id:  wkr-9c4f21a8\n  worktree:  ~/.agentmesh/worktrees/wkr-9c4f21a8 (branch: alex/wkr-9c4f21a8)`,
+    ask: `<span class="cli-prompt">$</span> <span class="cli-key">mesh ask --to ci-watchdog "Verify staging latency after PR #412"</span>\n<span class="cli-ok">✓</span> Delivered via real-time A2A hook (inbox_hint pushed)\n  reply: "p99 42ms, 0 error logs in last 30m — safe to release."`,
   };
 
   function getInitialLang() {
@@ -143,49 +173,96 @@
   const savedTheme = (() => {
     try { return localStorage.getItem("amesh.theme"); } catch { return null; }
   })();
-  const initialTheme = savedTheme === "dark" || savedTheme === "light"
-    ? savedTheme
-    : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-  applyTheme(initialTheme);
+  applyTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark");
   applyLang(lang);
 
   document.getElementById("lang-toggle")?.addEventListener("click", () => {
     applyLang(lang === "zh" ? "en" : "zh");
   });
-
   document.getElementById("theme-toggle")?.addEventListener("click", () => {
     const cur = document.documentElement.getAttribute("data-theme");
     applyTheme(cur === "dark" ? "light" : "dark");
   });
 
-  // Preview tabs
-  document.querySelectorAll("[data-preview-tab]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const target = btn.getAttribute("data-preview-tab");
-      document.querySelectorAll("[data-preview-tab]").forEach(b => b.classList.toggle("active", b === btn));
-      document.querySelectorAll("[data-preview-panel]").forEach(p => {
-        p.classList.toggle("active", p.getAttribute("data-preview-panel") === target);
+  // 4-step auto-advancing hero stage
+  const stageWrap = document.getElementById("hero-stage");
+  const storyBtns = Array.from(document.querySelectorAll("[data-story-btn]"));
+  const storyPanels = Array.from(document.querySelectorAll("[data-story-panel]"));
+  let currentStep = 0;
+  let storyTimer = null;
+  let paused = false;
+
+  function setStoryStep(index) {
+    currentStep = ((index % 4) + 4) % 4;
+    storyBtns.forEach((btn, i) => {
+      btn.classList.remove("active");
+      void btn.offsetWidth; // restart progress bar animation cleanly
+      if (i === currentStep) btn.classList.add("active");
+    });
+    storyPanels.forEach((panel, i) => {
+      panel.classList.toggle("active", i === currentStep);
+    });
+  }
+
+  function scheduleStory() {
+    if (storyTimer) clearInterval(storyTimer);
+    if (!storyBtns.length) return;
+    storyTimer = setInterval(() => {
+      if (!paused) setStoryStep(currentStep + 1);
+    }, 5000);
+  }
+
+  if (stageWrap && storyBtns.length) {
+    storyBtns.forEach((btn, i) => {
+      btn.addEventListener("click", () => {
+        setStoryStep(i);
+        scheduleStory();
       });
     });
-  });
+    stageWrap.addEventListener("mouseenter", () => {
+      paused = true;
+      stageWrap.classList.add("paused");
+    });
+    stageWrap.addEventListener("mouseleave", () => {
+      paused = false;
+      stageWrap.classList.remove("paused");
+    });
+    scheduleStory();
+  }
+
+  // Interactive CLI widget
+  const cliOutput = document.getElementById("cli-output");
+  const cliTabs = Array.from(document.querySelectorAll("[data-cli-tab]"));
+  function setCliTab(name) {
+    if (!cliOutput || !cliSamples[name]) return;
+    cliOutput.innerHTML = cliSamples[name];
+    cliTabs.forEach(btn => btn.classList.toggle("active", btn.getAttribute("data-cli-tab") === name));
+  }
+  if (cliTabs.length) {
+    cliTabs.forEach(btn => btn.addEventListener("click", () => setCliTab(btn.getAttribute("data-cli-tab"))));
+    setCliTab("discover");
+  }
 
   // Copy buttons
-  document.querySelectorAll("[data-copy]").forEach(btn => {
+  function wireCopy(btn, getText) {
     btn.addEventListener("click", async () => {
-      const text = btn.getAttribute("data-copy") || "";
+      const text = getText();
+      if (!text) return;
       try {
         await navigator.clipboard.writeText(text);
         btn.textContent = dict[lang].copied;
         setTimeout(() => { btn.textContent = dict[lang].copy; }, 1600);
       } catch {}
     });
+  }
+  document.querySelectorAll("[data-copy]").forEach(btn => {
+    wireCopy(btn, () => btn.getAttribute("data-copy") || "");
   });
 
   function formatSize(bytes) {
     if (!bytes || !Number.isFinite(bytes)) return "";
     return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
   }
-
   function escapeHtml(str) {
     return String(str)
       .replaceAll("&", "&amp;")
@@ -193,7 +270,6 @@
       .replaceAll(">", "&gt;")
       .replaceAll('"', "&quot;");
   }
-
   function renderMarkdown(md) {
     const lines = String(md || "").replace(/\r\n/g, "\n").split("\n");
     const out = [];
@@ -203,32 +279,19 @@
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     for (const raw of lines) {
       const line = raw.trim();
-      if (!line) {
-        if (inList) { out.push("</ul>"); inList = false; }
-        continue;
-      }
-      if (line.startsWith("### ")) {
-        if (inList) { out.push("</ul>"); inList = false; }
-        out.push(`<h3>${inline(line.slice(4))}</h3>`);
-      } else if (line.startsWith("## ")) {
-        if (inList) { out.push("</ul>"); inList = false; }
-        out.push(`<h2>${inline(line.slice(3))}</h2>`);
-      } else if (line.startsWith("> ")) {
-        if (inList) { out.push("</ul>"); inList = false; }
-        out.push(`<blockquote>${inline(line.slice(2))}</blockquote>`);
-      } else if (line.startsWith("- ") || line.startsWith("* ")) {
+      if (!line) { if (inList) { out.push("</ul>"); inList = false; } continue; }
+      if (line.startsWith("### ")) { if (inList) { out.push("</ul>"); inList = false; } out.push(`<h3>${inline(line.slice(4))}</h3>`); }
+      else if (line.startsWith("## ")) { if (inList) { out.push("</ul>"); inList = false; } out.push(`<h2>${inline(line.slice(3))}</h2>`); }
+      else if (line.startsWith("> ")) { if (inList) { out.push("</ul>"); inList = false; } out.push(`<blockquote>${inline(line.slice(2))}</blockquote>`); }
+      else if (line.startsWith("- ") || line.startsWith("* ")) {
         if (!inList) { out.push("<ul>"); inList = true; }
         out.push(`<li>${inline(line.slice(2))}</li>`);
-      } else {
-        if (inList) { out.push("</ul>"); inList = false; }
-        out.push(`<p>${inline(line)}</p>`);
-      }
+      } else { if (inList) { out.push("</ul>"); inList = false; } out.push(`<p>${inline(line)}</p>`); }
     }
     if (inList) out.push("</ul>");
     return out.join("\n");
   }
 
-  // Hydrate latest version & download links from /updates/latest.json
   async function hydrateLatest() {
     try {
       const resp = await fetch("/updates/latest.json");
@@ -236,39 +299,30 @@
       const manifest = await resp.json();
       const ver = manifest.version ? `v${manifest.version}` : "";
       if (ver) {
-        const tagEl = document.getElementById("hero-version-tag");
-        if (tagEl) tagEl.textContent = ver;
+        for (const id of ["hero-version-tag", "hero-btn-ver"]) {
+          const el = document.getElementById(id);
+          if (el) el.textContent = ver;
+        }
       }
       const arm = manifest.platforms?.["darwin-arm64"];
       const dmgUrl = manifest.downloads?.["darwin-arm64"] || (ver ? `/updates/download/${ver}/A.ME-${manifest.version}-arm64.dmg` : "");
-      const primaryBtn = document.getElementById("primary-download-btn");
-      if (primaryBtn && dmgUrl) primaryBtn.setAttribute("href", dmgUrl);
-      const dmgLink = document.getElementById("dl-mac-arm64-dmg");
-      if (dmgLink && dmgUrl) dmgLink.setAttribute("href", dmgUrl);
+      for (const id of ["primary-download-btn", "dl-mac-arm64-dmg", "final-download-btn"]) {
+        const el = document.getElementById(id);
+        if (el && dmgUrl) el.setAttribute("href", dmgUrl);
+      }
       const zipLink = document.getElementById("dl-mac-arm64-zip");
       if (zipLink && arm?.url) zipLink.setAttribute("href", arm.url);
 
-      const meta = document.getElementById("hero-file-meta");
-      if (meta && arm) {
-        const sizeStr = arm.size ? ` · ${formatSize(arm.size)}` : "";
-        const shaStr = arm.sha256 ? ` · SHA-256 ${arm.sha256.slice(0, 10)}…` : "";
-        meta.textContent = `${ver} · macOS 13+ (arm64)${sizeStr}${shaStr}`;
-      }
-
-      const mapPlatform = (key, btnId, metaId) => {
-        const asset = manifest.platforms?.[key];
-        const btn = document.getElementById(btnId);
-        const m = document.getElementById(metaId);
-        if (asset?.url && btn) {
-          btn.setAttribute("href", asset.url);
-          btn.classList.add("btn-primary");
-          btn.textContent = `Download ${ver}`;
-          if (m && asset.size) m.textContent = `${formatSize(asset.size)} · SHA-256 verified`;
+      if (arm?.sha256) {
+        const shaBox = document.getElementById("sha-box");
+        const shaVal = document.getElementById("sha-value");
+        const shaBtn = document.getElementById("sha-copy-btn");
+        if (shaBox && shaVal) {
+          shaVal.textContent = `SHA-256 (.zip): ${arm.sha256}`;
+          shaBox.style.display = "flex";
+          if (shaBtn) wireCopy(shaBtn, () => arm.sha256);
         }
-      };
-      mapPlatform("darwin-x64", "dl-mac-x64-btn", "dl-mac-x64-meta");
-      mapPlatform("linux-x64", "dl-linux-x64-btn", "dl-linux-x64-meta");
-      mapPlatform("win32-x64", "dl-win-x64-btn", "dl-win-x64-meta");
+      }
     } catch {}
   }
 
@@ -278,26 +332,7 @@
     try {
       let releases = [];
       const resp = await fetch("/updates/releases.json");
-      if (resp.ok) {
-        releases = await resp.json();
-      } else {
-        const fallback = await fetch("/updates/latest.json");
-        if (fallback.ok) {
-          const latest = await fallback.json();
-          releases = [{
-            tag: `v${latest.version}`,
-            name: `A.ME v${latest.version}`,
-            publishedAt: latest.releaseDate,
-            prerelease: latest.channel === "beta",
-            body: latest.notes || "",
-            assets: Object.entries(latest.platforms || {}).map(([platform, info]) => ({
-              name: `${platform} (${info.kind || "archive"})`,
-              url: info.url,
-              size: info.size,
-            })),
-          }];
-        }
-      }
+      if (resp.ok) releases = await resp.json();
       if (!Array.isArray(releases) || releases.length === 0) {
         root.innerHTML = `<div class="release-card"><p style="margin:0;color:var(--text-muted)">${escapeHtml(dict[lang].clEmpty)}</p></div>`;
         return;
@@ -306,15 +341,15 @@
         const date = rel.publishedAt ? new Date(rel.publishedAt).toISOString().slice(0, 10) : "";
         const assetsHtml = (rel.assets || [])
           .filter(a => a && a.name && !a.name.endsWith(".blockmap"))
-          .map(a => `<a class="btn" style="font-size:12.5px;padding:6px 11px" href="${escapeHtml(a.url)}">${escapeHtml(a.name)}${a.size ? ` · ${formatSize(a.size)}` : ""}</a>`)
+          .map(a => `<a class="btn" style="height:32px;font-size:12px;padding:0 11px" href="${escapeHtml(a.url)}">${escapeHtml(a.name)}${a.size ? ` · ${formatSize(a.size)}` : ""}</a>`)
           .join("");
         return `
           <article class="release-card">
             <div class="release-head">
               <h2>${escapeHtml(rel.name || rel.tag)}</h2>
               <div style="display:flex;gap:8px;align-items:center">
-                ${rel.prerelease ? '<span class="badge">Beta</span>' : '<span class="badge green">Stable</span>'}
-                ${date ? `<span style="color:var(--text-muted);font-size:12.5px;font-family:var(--mono)">${escapeHtml(date)}</span>` : ""}
+                ${rel.prerelease ? '<span class="status-chip">Beta</span>' : '<span class="status-chip green">Stable</span>'}
+                ${date ? `<span class="tnum" style="color:var(--text-muted);font-size:12.5px;font-family:var(--mono)">${escapeHtml(date)}</span>` : ""}
               </div>
             </div>
             <div class="release-body">${renderMarkdown(rel.body)}</div>
