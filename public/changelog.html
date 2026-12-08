@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Changelog — A.ME | amesh.dev</title>
+  <meta name="description" content="Release history and downloads for A.ME desktop client." />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="changelog">
+  <div class="nav-wrap">
+    <header class="container nav">
+      <a href="/" class="brand">
+        <img src="/assets/logo.png" alt="A.ME logo" />
+        <span>A.ME</span>
+        <span class="brand-domain">amesh.dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/#features" data-i18n="navFeatures">Features</a>
+        <a href="/#quickstart" data-i18n="navQuickStart">Quick Start</a>
+        <a href="/#download" data-i18n="navDownload">Download</a>
+        <a href="/changelog.html" style="color:var(--text);font-weight:600" data-i18n="navChangelog">Changelog</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" id="lang-toggle" aria-label="Switch language">中文</button>
+        <button type="button" class="btn btn-ghost" id="theme-toggle" aria-label="Toggle theme">◐</button>
+        <a href="/#download" class="btn btn-primary" data-i18n="navGetApp">Download</a>
+      </div>
+    </header>
+  </div>
+
+  <main class="section" style="border-top:none;padding-top:52px">
+    <div class="container" style="max-width:860px">
+      <div class="section-head" style="margin-bottom:32px">
+        <span class="eyebrow" data-i18n="clEyebrow">Release History</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(30px,4vw,42px);letter-spacing:-0.03em" data-i18n="clTitle">Changelog</h1>
+        <p data-i18n="clSub">Every A.ME desktop release, verified checksum, and direct download link.</p>
+      </div>
+
+      <div id="changelog-root" class="changelog-list">
+        <div class="release-card"><p style="margin:0;color:var(--text-muted)" data-i18n="clLoading">Loading releases…</p></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="/assets/logo.png" alt="" style="width:22px;height:22px" />
+        <span>A.ME · amesh.dev</span>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/updates/latest.json">latest.json</a>
+        <a href="https://github.com/wp3xpp/A.ME/releases" target="_blank" rel="noopener">GitHub Releases</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.ME — Cross-Machine AI Coding Agent Workspace | amesh.dev</title>
+  <meta name="description" content="Coordinate Antigravity, Codex, and Claude Code agents across all your machines with quota-aware scheduling, Work-Cell swarm topology, and zero-interruption local nodes." />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <meta property="og:title" content="A.ME — Cross-Machine AI Coding Agent Workspace" />
+  <meta property="og:description" content="One workspace to orchestrate Antigravity, Codex, and Claude Code across your MacBook, Mac mini, and Linux servers." />
+  <meta property="og:image" content="https://amesh.dev/assets/icon.png" />
+  <meta property="og:url" content="https://amesh.dev" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="nav-wrap">
+    <header class="container nav">
+      <a href="/" class="brand">
+        <img src="/assets/logo.png" alt="A.ME logo" />
+        <span>A.ME</span>
+        <span class="brand-domain">amesh.dev</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#quickstart" data-i18n="navQuickStart">Quick Start</a>
+        <a href="#download" data-i18n="navDownload">Download</a>
+        <a href="/changelog.html" data-i18n="navChangelog">Changelog</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" id="lang-toggle" aria-label="Switch language">中文</button>
+        <button type="button" class="btn btn-ghost" id="theme-toggle" aria-label="Toggle theme">◐</button>
+        <a href="#download" class="btn btn-primary" id="nav-download-btn" data-i18n="navGetApp">Download</a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <a href="/changelog.html" class="version-pill" id="hero-version-pill">
+            <span class="dot"></span>
+            <strong id="hero-version-tag">v0.1.1</strong>
+            <span data-i18n="heroPillText">Now available for macOS · Live auto-updates via amesh.dev</span>
+          </a>
+
+          <h1 class="hero-title" data-i18n-html="heroTitle">
+            One Workspace.<br />
+            <span class="accent">Every Machine. Every Agent.</span>
+          </h1>
+
+          <p class="hero-sub" data-i18n="heroSub">
+            A.ME unites Antigravity, Codex, and Claude Code across your MacBook, Mac mini, and Linux hosts — with quota-aware scheduling, visual Work-Cell swarms, and always-on resident bots.
+          </p>
+
+          <div class="hero-cta">
+            <a id="primary-download-btn" href="#download" class="btn btn-primary btn-lg">
+              <span data-i18n="heroDownloadMac">Download for macOS (Apple Silicon)</span>
+            </a>
+            <a href="/changelog.html" class="btn btn-lg" data-i18n="heroChangelog">View Changelog</a>
+          </div>
+
+          <div class="hero-meta">
+            <span id="hero-file-meta">macOS 13+ (arm64) · SHA-256 verified</span>
+            <span>·</span>
+            <a href="#download" data-i18n="heroAllPlatforms">All platforms &amp; checksums</a>
+          </div>
+        </div>
+
+        <!-- Interactive Live UI Showcase (Public Demo Workspace) -->
+        <div class="preview-shell" aria-label="Interactive A.ME interface preview">
+          <div class="preview-bar">
+            <div class="traffic-lights"><span></span><span></span><span></span></div>
+            <div class="preview-tabs" role="tablist">
+              <button type="button" class="active" data-preview-tab="swarm" data-i18n="tabSwarm">Swarm Topology</button>
+              <button type="button" data-preview-tab="quota" data-i18n="tabQuota">Quota Routing</button>
+              <button type="button" data-preview-tab="bots" data-i18n="tabBots">Resident Bots</button>
+            </div>
+            <div class="preview-status">
+              <span class="dot"></span>
+              <span>2/2 nodes online · 3/20 slots</span>
+            </div>
+          </div>
+
+          <div class="preview-body">
+            <aside class="mock-sidebar">
+              <div class="mock-section-label" data-i18n="mockBotsLabel">Resident Bots</div>
+              <div>
+                <div class="mock-item"><span><i class="mock-dot" style="background:#10b981"></i>ci-watchdog</span><small>Mac mini</small></div>
+                <div class="mock-item"><span><i class="mock-dot" style="background:#f43f5e"></i>release-ops</span><small>Linux</small></div>
+              </div>
+              <div class="mock-section-label" data-i18n="mockProjectsLabel">Projects</div>
+              <div>
+                <div class="mock-item active"><span>acme-platform</span><small>3 active</small></div>
+                <div class="mock-item"><span>payments-sdk</span><small>idle</small></div>
+                <div class="mock-item"><span>mesh-docs</span><small>idle</small></div>
+              </div>
+              <div class="mock-quota-footer">
+                <div class="mock-quota-row"><span>Codex · 5h</span><strong>88%</strong></div>
+                <div class="mock-bar"><span style="width:88%"></span></div>
+                <div class="mock-quota-row"><span>Antigravity · 5h</span><strong>94%</strong></div>
+                <div class="mock-bar"><span style="width:94%"></span></div>
+              </div>
+            </aside>
+
+            <!-- Tab 1: Swarm Topology -->
+            <div class="mock-main active" data-preview-panel="swarm">
+              <div class="boss-bar-card">
+                <div class="boss-bar-head">
+                  <div><span class="boss-tag">SWARM</span><span data-i18n="mockSwarmTitle">Zero-Downtime API v3 Migration (3/4 Waves Done)</span></div>
+                  <span style="color:var(--accent);font-family:var(--mono);font-size:12px">HP 32% · 2 active</span>
+                </div>
+                <div class="boss-hp-track"><div class="boss-hp-fill"></div></div>
+              </div>
+
+              <svg class="swarm-svg" viewBox="0 0 720 250" role="img" aria-label="Hexagonal Work-Cell Swarm Graph">
+                <!-- Signal lines -->
+                <line x1="360" y1="125" x2="210" y2="66" stroke="#10b981" stroke-width="2" opacity="0.65" />
+                <line x1="360" y1="125" x2="510" y2="66" stroke="#10b981" stroke-width="2" opacity="0.65" />
+                <line x1="360" y1="125" x2="210" y2="186" stroke="#3b82f6" stroke-width="2" class="flow-line" />
+                <line x1="360" y1="125" x2="510" y2="186" stroke="#f43f5e" stroke-width="2" class="flow-line" />
+
+                <!-- Center Coordinator Hex -->
+                <g transform="translate(360,125)">
+                  <polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="rgba(124,58,237,0.12)" stroke="#7c3aed" stroke-width="2" />
+                  <text y="-6" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="700">Coordinator</text>
+                  <text y="11" text-anchor="middle" fill="var(--text-muted)" font-size="10" font-family="ui-monospace,monospace">AGY · Mac mini</text>
+                  <text y="26" text-anchor="middle" fill="#10b981" font-size="10" font-weight="600">3/4 done</text>
+                </g>
+
+                <!-- Worker 1 (Done) -->
+                <g transform="translate(210,66)">
+                  <polygon points="0,-42 37,-21 37,21 0,42 -37,21 -37,-21" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.8" />
+                  <text y="-4" text-anchor="middle" fill="currentColor" font-size="10.5" font-weight="650">Wave A · Proto</text>
+                  <text y="12" text-anchor="middle" fill="#10b981" font-size="10" font-weight="700">✓ K.O. · Codex</text>
+                </g>
+
+                <!-- Worker 2 (Done) -->
+                <g transform="translate(510,66)">
+                  <polygon points="0,-42 37,-21 37,21 0,42 -37,21 -37,-21" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.8" />
+                  <text y="-4" text-anchor="middle" fill="currentColor" font-size="10.5" font-weight="650">Wave B · Store</text>
+                  <text y="12" text-anchor="middle" fill="#10b981" font-size="10" font-weight="700">✓ K.O. · Claude</text>
+                </g>
+
+                <!-- Worker 3 (Active) -->
+                <g transform="translate(210,186)">
+                  <polygon points="0,-42 37,-21 37,21 0,42 -37,21 -37,-21" fill="rgba(59,130,246,0.12)" stroke="#3b82f6" stroke-width="1.8" />
+                  <text y="-4" text-anchor="middle" fill="currentColor" font-size="10.5" font-weight="650">Wave C · Tests</text>
+                  <text y="12" text-anchor="middle" fill="#3b82f6" font-size="10" font-family="ui-monospace,monospace">Codex @MacBook</text>
+                </g>
+
+                <!-- Worker 4 (Active) -->
+                <g transform="translate(510,186)">
+                  <polygon points="0,-42 37,-21 37,21 0,42 -37,21 -37,-21" fill="rgba(244,63,94,0.12)" stroke="#f43f5e" stroke-width="1.8" />
+                  <text y="-4" text-anchor="middle" fill="currentColor" font-size="10.5" font-weight="650">Wave D · UI</text>
+                  <text y="12" text-anchor="middle" fill="#f43f5e" font-size="10" font-family="ui-monospace,monospace">AGY @Mac mini</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Tab 2: Quota Routing -->
+            <div class="mock-main" data-preview-panel="quota">
+              <div class="quota-grid">
+                <div class="quota-node-card">
+                  <div class="quota-node-head"><span>Mac mini (Hub)</span><span class="badge green">Online · 2/10 slots</span></div>
+                  <div class="mock-quota-row"><span>Codex Pro · 7d window</span><strong>88% left</strong></div>
+                  <div class="mock-bar"><span style="width:88%"></span></div>
+                  <div class="mock-quota-row"><span>Antigravity Gemini · 5h</span><strong>96% left</strong></div>
+                  <div class="mock-bar"><span style="width:96%"></span></div>
+                  <div class="mock-quota-row"><span>Claude &amp; GPT · 5h</span><strong>100% left</strong></div>
+                  <div class="mock-bar"><span style="width:100%"></span></div>
+                </div>
+                <div class="quota-node-card">
+                  <div class="quota-node-head"><span>MacBook Pro (Local)</span><span class="badge green">Collab Only · 1/10</span></div>
+                  <div class="mock-quota-row"><span>Codex Plus · 5h window</span><strong>76% left</strong></div>
+                  <div class="mock-bar"><span style="width:76%"></span></div>
+                  <div class="mock-quota-row"><span>Antigravity Gemini · 5h</span><strong>63% left</strong></div>
+                  <div class="mock-bar"><span style="width:63%"></span></div>
+                  <div class="mock-quota-row"><span>Detached Sidecar</span><strong>Protected</strong></div>
+                  <div class="mock-bar"><span style="width:100%;background:var(--green)"></span></div>
+                </div>
+              </div>
+              <div class="code-box">
+                <code>scheduler: auto-routed Codex worker → Mac mini (headroom +12%, repo cached)</code>
+                <span class="badge green">0ms stall</span>
+              </div>
+            </div>
+
+            <!-- Tab 3: Resident Bots -->
+            <div class="mock-main" data-preview-panel="bots">
+              <div class="bot-timeline">
+                <div class="bot-row">
+                  <div>
+                    <strong>ci-watchdog · @Mac mini</strong>
+                    <span>Cron <code>0 * * * *</code> · Scans build regressions &amp; spawns isolated fix workers on failure</span>
+                  </div>
+                  <span class="badge green">Healthy</span>
+                </div>
+                <div class="bot-row">
+                  <div>
+                    <strong>release-ops · @Linux-EU</strong>
+                    <span>A2A Inbox enabled · Receives handoffs from laptop coordinators &amp; runs staging checks</span>
+                  </div>
+                  <span class="badge green">Standing by</span>
+                </div>
+                <div class="bot-row">
+                  <div>
+                    <strong>Detached Local Node</strong>
+                    <span>Quit or upgrade the A.ME desktop UI anytime — running agents stay completely uninterrupted</span>
+                  </div>
+                  <span class="badge">Zero Downtime</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Highlights -->
+    <section id="features" class="section section-subtle">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="featuresEyebrow">Built for Multi-Machine Workflows</span>
+          <h2 data-i18n="featuresTitle">Everything your coding agents need to work as a team</h2>
+          <p data-i18n="featuresSub">Stop juggling terminal tabs, SSH windows, and rate-limited accounts. A.ME turns every machine you own into one coordinated agent mesh.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3 data-i18n="feat1Title">Cross-Machine, Multi-Engine Pool</h3>
+            <p data-i18n="feat1Body">Pair your MacBook, Mac mini, and Linux servers over LAN or Tailscale. Schedule Antigravity, Codex, and Claude Code automatically based on live model-group quota headroom and slot availability.</p>
+            <div class="card-tags">
+              <span class="chip">Antigravity</span>
+              <span class="chip">Codex</span>
+              <span class="chip">Claude Code</span>
+              <span class="chip">Quota Routing</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⬡</div>
+            <h3 data-i18n="feat2Title">Work-Cell Swarm Collaboration</h3>
+            <p data-i18n="feat2Body">Spawn a coordinator that delegates waves of parallel workers in isolated Git worktrees. Track real-time A2A message flow, hexagonal topology, Boss progress, and inline Mermaid architecture diagrams.</p>
+            <div class="card-tags">
+              <span class="chip">Git Worktrees</span>
+              <span class="chip">A2A Messaging</span>
+              <span class="chip">Mermaid Render</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">∞</div>
+            <h3 data-i18n="feat3Title">Resident Bots &amp; Detached Sidecar</h3>
+            <p data-i18n="feat3Body">Keep specialized ops and review bots running 24/7 with cron schedules. The local node runs detached from the UI so you can close or auto-update A.ME without killing active agent turns.</p>
+            <div class="card-tags">
+              <span class="chip">Cron Schedules</span>
+              <span class="chip">Detached Node</span>
+              <span class="chip">Graceful Drain</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⌘</div>
+            <h3 data-i18n="feat4Title">Zero-Friction CLI &amp; Skill Sync</h3>
+            <p data-i18n="feat4Body">A.ME automatically installs and updates the bundled <code>mesh</code> CLI and AgentMesh Skill, letting external Antigravity, Codex, and Claude Code sessions discover and invoke your cluster natively.</p>
+            <div class="card-tags">
+              <span class="chip">mesh CLI</span>
+              <span class="chip">Auto-Linked Skills</span>
+              <span class="chip">Built-in Terminal</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start -->
+    <section id="quickstart" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="qsEyebrow">Up and Running in 60 Seconds</span>
+          <h2 data-i18n="qsTitle">Start locally, scale to every machine you own</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3 data-i18n="qs1Title">Install A.ME Desktop</h3>
+            <p data-i18n="qs1Body">Drag A.ME.app into Applications. It automatically discovers your logged-in Antigravity, Codex, and Claude Code engines.</p>
+            <div class="code-box">
+              <code>xattr -dr com.apple.quarantine /Applications/A.ME.app</code>
+              <button type="button" class="copy-btn" data-copy="xattr -dr com.apple.quarantine /Applications/A.ME.app" data-i18n="copy">Copy</button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3 data-i18n="qs2Title">Pair a Second Machine</h3>
+            <p data-i18n="qs2Body">Click “Pair Node” in Cluster Hub to generate a one-time join command for your Mac mini or Linux workstation.</p>
+            <div class="code-box">
+              <code>mesh join --token &lt;join-token&gt;</code>
+              <button type="button" class="copy-btn" data-copy="mesh join --token <join-token>" data-i18n="copy">Copy</button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3 data-i18n="qs3Title">Dispatch Parallel Tasks</h3>
+            <p data-i18n="qs3Body">Pick a project, start a Coordinator or Resident Bot, and let A.ME route work across nodes and engines automatically.</p>
+            <div class="code-box">
+              <code>mesh discover --json</code>
+              <button type="button" class="copy-btn" data-copy="mesh discover --json" data-i18n="copy">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads & Update Feeds -->
+    <section id="download" class="section section-subtle">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="dlEyebrow">Downloads</span>
+          <h2 data-i18n="dlTitle">Get the latest release of A.ME</h2>
+          <p id="dl-release-summary" data-i18n="dlSub">All packages include SHA-256 verification and automatic in-app updates.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="dl-card recommended">
+            <h4>macOS (Apple Silicon)</h4>
+            <div class="muted" id="dl-mac-arm64-meta">M1 / M2 / M3 / M4 · .dmg &amp; .zip</div>
+            <a id="dl-mac-arm64-dmg" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64.dmg" class="btn btn-primary" data-i18n="downloadDmg">Download .dmg</a>
+            <a id="dl-mac-arm64-zip" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64-mac.zip" class="btn" data-i18n="downloadZip">Download .zip</a>
+          </div>
+
+          <div class="dl-card">
+            <h4>macOS (Intel)</h4>
+            <div class="muted" id="dl-mac-x64-meta">x86_64 · Coming in multi-arch CI</div>
+            <a id="dl-mac-x64-btn" href="/changelog.html" class="btn" data-i18n="viewReleases">View Releases</a>
+          </div>
+
+          <div class="dl-card">
+            <h4>Linux (x64)</h4>
+            <div class="muted" id="dl-linux-x64-meta">AppImage / .deb · Coming in multi-arch CI</div>
+            <a id="dl-linux-x64-btn" href="/changelog.html" class="btn" data-i18n="viewReleases">View Releases</a>
+          </div>
+
+          <div class="dl-card">
+            <h4>Windows (x64)</h4>
+            <div class="muted" id="dl-win-x64-meta">NSIS Installer · Coming in multi-arch CI</div>
+            <a id="dl-win-x64-btn" href="/changelog.html" class="btn" data-i18n="viewReleases">View Releases</a>
+          </div>
+        </div>
+
+        <div class="feed-banner">
+          <div>
+            <strong data-i18n="feedTitle">Official Auto-Update Feed</strong>
+            <div style="color:var(--text-secondary);font-size:13.5px" data-i18n="feedSub">
+              Served globally over Cloudflare Edge with SHA-256 integrity verification. Self-hosted teams can also mirror directly to their Control Plane.
+            </div>
+          </div>
+          <div class="code-box" style="margin:0">
+            <code>https://amesh.dev/updates/latest.json</code>
+            <button type="button" class="copy-btn" data-copy="https://amesh.dev/updates/latest.json" data-i18n="copy">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="/assets/logo.png" alt="" style="width:22px;height:22px" />
+        <span>A.ME</span>
+        <span style="font-weight:400;color:var(--text-muted)">· amesh.dev</span>
+      </div>
+      <div class="footer-links">
+        <a href="/changelog.html" data-i18n="navChangelog">Changelog</a>
+        <a href="/updates/latest.json">latest.json</a>
+        <a href="https://github.com/wp3xpp/A.ME/releases" target="_blank" rel="noopener">GitHub Releases</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
