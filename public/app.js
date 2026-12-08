@@ -25,8 +25,8 @@
       f4Body: "Launch A.ME to bootstrap a local node, auto-discover hosts over LAN mDNS or Tailscale with zero port forwarding, and auto-sync the mesh CLI & Skills.",
       f2Title: "Zero stalls. Quota-aware placement.",
       f2Body: "Continuously probe Antigravity, Codex, and Claude Code quotas and auto-place workers on the node with the highest headroom.",
-      f3Title: "Restart the UI. Never the work.",
-      f3Body: "Detached local nodes and 24/7 cron resident bots survive desktop restarts and atomic edge updates with zero interrupted turns.",
+      f3Title: "1-click shift handoff. Native A2A from any client.",
+      f3Body: "Close your laptop and transfer live sessions—with context and cron schedules intact—to an always-on host, or invoke A.ME directly from Antigravity, Claude Code, and Codex over native A2A.",
       compEyebrow: "THE MESH CLI & MULTI-NODE",
       compTitle: "Start on one Mac.<br /><em>Scale to every host.</em>",
       compLead: "Pair your MacBook, always-on Mac mini, and Linux servers over LAN or Tailscale in one command.",
@@ -70,8 +70,8 @@
       f4Body: "打开即自动拉起本机节点，通过局域网 mDNS 与 Tailscale 零端口转发自动发现并入网，同时向各引擎自动同步 mesh CLI 与 Skill。",
       f2Title: "零卡顿的实时额度路由。",
       f2Body: "按模型组剩余配额与本地代码缓存自动择优落点，跨账号与跨机器平滑分流，告别 5 小时限流干等。",
-      f3Title: "界面可随时重启，任务永不中断。",
-      f3Body: "本机节点独立运行并自带守护重启，配合 24/7 Cron 常驻 Bot，热更新客户端也不会打断执行中的任务。",
+      f3Title: "一键跨机交班，任意客户端原生调起。",
+      f3Body: "合上笔记本，一键把运行中的会话连同上下文与定时任务交班给常驻机（开盖再无缝收班）；也可在 Antigravity、Claude Code、Codex 中直接通过原生 A2A 协议调起 A.ME 跨机协同。",
       compEyebrow: "MESH 命令行与多机扩展",
       compTitle: "从一台 Mac 起步。<br /><em>扩展至你的每一台主机。</em>",
       compLead: "一条配对命令，即可通过局域网或 Tailscale 将 MacBook、常驻 Mac mini 与 Linux 机器连成集群。",
@@ -93,8 +93,8 @@
   };
 
   const cliSamples = {
+    transfer: `<span style="color:#ff5e7e">$</span> mesh transfer swarm-lead --node "Mac mini" \\\n    --prompt "Continue backend issues overnight"\n\n<span style="color:#34d399">✓</span> Stopped laptop run (worktree preserved)\n<span style="color:#34d399">✓</span> Synced context &amp; cron → <strong style="color:#fff">Mac mini</strong>\n<span style="color:#34d399">✓</span> Native A2A live · MacBook ⇄ Mac mini`,
     discover: `<span style="color:#ff5e7e">$</span> mesh discover --json\n{\n  "hint": "<span style="color:#34d399">Mac mini · AGY 96%, Codex 88%</span>",\n  "nodes": [\n    { "node": "Mac mini", "slots": "2/10", "up": true },\n    { "node": "MacBook",  "slots": "1/10", "mode": "collab" },\n    { "node": "Linux-01", "slots": "1/10", "up": true }\n  ]\n}`,
-    spawn: `<span style="color:#ff5e7e">$</span> mesh spawn --engine codex --project acme-core \\\n    --task "Implement retry backoff &amp; tests"\n\n<span style="color:#34d399">✓</span> Placed on <strong style="color:#fff">Mac mini</strong> (4ms · +14% headroom)\n  agent:    wkr-9c4f21a8\n  worktree: alex/wkr-9c4f21a8 (isolated)`,
     join: `<span style="color:#ff5e7e">$</span> mesh join --control http://192.168.5.217:7878 \\\n    --token join_8f2a...c91d --name "Mac mini"\n\n<span style="color:#34d399">✓</span> Authenticated &amp; paired to cluster\n<span style="color:#34d399">✓</span> Probed engines: Antigravity (96%), Codex (88%)\n<span style="color:#34d399">✓</span> Detached node online · ready for swarms`,
   };
 
@@ -155,7 +155,7 @@
   }
   if (cliBtns.length) {
     cliBtns.forEach(b => b.addEventListener("click", () => setCli(b.getAttribute("data-cli"))));
-    setCli("discover");
+    setCli("transfer");
   }
 
   function wireCopy(btn, getText) {
