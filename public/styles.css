@@ -218,9 +218,9 @@ html[lang="zh-CN"] h1.hero-title {
 }
 .hero-sub {
   margin: 0 0 38px;
-  max-width: 560px;
-  font-size: clamp(16px, 1.8vw, 19.5px);
-  line-height: 1.5;
+  max-width: 680px;
+  font-size: clamp(16px, 1.8vw, 19px);
+  line-height: 1.55;
   color: #dce2ec;
   font-weight: 450;
 }

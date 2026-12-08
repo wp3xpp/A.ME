@@ -89,7 +89,7 @@
   };
 
   const cliSamples = {
-    discover: `<span style="color:#ff5e7e">$</span> mesh discover --json\n{\n  "scheduling_hint": "<span style="color:#34d399">Mac mini highest headroom (AGY 96%, Codex 88%)</span>",\n  "nodes": [\n    { "name": "Mac mini", "slots": "2/10", "status": "online" },\n    { "name": "MacBook",  "slots": "1/10", "sharing": "collab_only" },\n    { "name": "Linux-01", "slots": "1/10", "status": "online" }\n  ]\n}`,
+    discover: `<span style="color:#ff5e7e">$</span> mesh discover --json\n{\n  "hint": "<span style="color:#34d399">Mac mini · AGY 96%, Codex 88%</span>",\n  "nodes": [\n    { "node": "Mac mini", "slots": "2/10", "up": true },\n    { "node": "MacBook",  "slots": "1/10", "mode": "collab" },\n    { "node": "Linux-01", "slots": "1/10", "up": true }\n  ]\n}`,
     spawn: `<span style="color:#ff5e7e">$</span> mesh spawn --engine codex --project acme-core \\\n    --task "Implement retry backoff &amp; tests"\n\n<span style="color:#34d399">✓</span> Placed on <strong style="color:#fff">Mac mini</strong> (4ms · +14% headroom)\n  agent:    wkr-9c4f21a8\n  worktree: alex/wkr-9c4f21a8 (isolated)`,
     join: `<span style="color:#ff5e7e">$</span> mesh join --control http://192.168.5.217:7878 \\\n    --token join_8f2a...c91d --name "Mac mini"\n\n<span style="color:#34d399">✓</span> Authenticated &amp; paired to cluster\n<span style="color:#34d399">✓</span> Probed engines: Antigravity (96%), Codex (88%)\n<span style="color:#34d399">✓</span> Detached node online · ready for swarms`,
   };
