@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,63 +8,60 @@
   <link rel="icon" type="image/png" href="/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
 </head>
 <body data-page="changelog">
-  <div class="nav-wrap">
-    <header class="container nav">
+  <header class="navigation">
+    <div class="nav-inner">
       <a href="/" class="brand">
         <img src="/assets/logo.png" alt="A.ME" />
         <span>A.ME</span>
-        <span class="brand-sep" aria-hidden="true"></span>
-        <span class="brand-domain">amesh.dev</span>
       </a>
-      <nav class="nav-links" aria-label="Main">
-        <a href="/#features" data-i18n="navFeatures">Capabilities</a>
-        <a href="/#compare" data-i18n="navCompare">Why A.ME</a>
-        <a href="/#download" data-i18n="navDownload">Download</a>
-        <a href="/changelog" class="active" data-i18n="navChangelog">Changelog</a>
-      </nav>
-      <div class="nav-actions">
-        <button type="button" class="btn btn-ghost" id="lang-toggle" aria-label="Switch language">中文</button>
-        <button type="button" class="btn btn-ghost" id="theme-toggle" aria-label="Toggle theme">
-          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-        <a href="/#download" class="btn btn-primary" data-i18n="navGetApp">Download</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/#preview" data-i18n="navControlPlane">Control Plane</a>
+          <a href="/#inside" data-i18n="navInside">Inside A.ME</a>
+          <a href="/#companion" data-i18n="navCli">CLI &amp; Nodes</a>
+          <a href="/changelog" class="active" data-i18n="navChangelog">Changelog</a>
+        </nav>
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language">中文</button>
+        <a href="/#companion" class="btn-pill btn-pill-sm">
+          <span data-i18n="navDownload">Download</span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </span>
+        </a>
       </div>
-    </header>
-  </div>
+    </div>
+  </header>
 
-  <main class="section" style="border-top:none;padding-top:60px">
-    <div class="container" style="max-width:860px">
-      <div class="section-head" style="margin-bottom:36px">
-        <span class="eyebrow" data-i18n="clEyebrow">Release History</span>
-        <h1 style="margin:0 0 10px;font-size:clamp(32px,4.2vw,44px);letter-spacing:-0.035em" data-i18n="clTitle">Changelog</h1>
-        <p data-i18n="clSub">Every A.ME desktop release, verified checksum, and direct edge download.</p>
-      </div>
-
+  <main class="section-band">
+    <div class="frame changelog-wrap">
+      <span class="eyebrow" data-i18n="clEyebrow">RELEASE HISTORY</span>
+      <h2 class="editorial" data-i18n-html="clTitle">Every release. <em>Every improvement.</em></h2>
       <div id="changelog-root" class="changelog-list">
-        <div class="release-card"><p style="margin:0;color:var(--text-muted)" data-i18n="clLoading">Loading releases…</p></div>
+        <div class="release-card"><p style="margin:0;color:var(--muted)" data-i18n="clLoading">Loading releases…</p></div>
       </div>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="brand">
-        <img src="/assets/logo.png" alt="" style="width:20px;height:20px" />
+  <footer>
+    <div class="frame footer-inner">
+      <a href="/" class="brand" style="font-size:15px">
+        <img src="/assets/logo.png" alt="" style="width:22px;height:22px;border-radius:6px" />
         <span>A.ME</span>
-        <span class="brand-domain">amesh.dev</span>
-      </div>
+      </a>
       <div class="footer-links">
         <a href="/">Home</a>
         <a href="/updates/latest.json">latest.json</a>
-        <a href="https://github.com/wp3xpp/A.ME/releases" target="_blank" rel="noopener">GitHub Releases</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/wp3xpp/A.ME/releases" target="_blank" rel="noopener">GitHub Releases ↗</a>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js?v=2"></script>
+  <script src="/app.js?v=3"></script>
 </body>
 </html>
