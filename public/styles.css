@@ -350,14 +350,14 @@ h2.editorial em {
   color: var(--muted);
 }
 
-/* Section 3: 3-Column Feature Cards (#inside) */
+/* Section 3: 2x2 Bento Feature Cards (#inside) */
 .inside-section {
   padding: 84px 48px;
 }
 .inside-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
   margin-top: 44px;
 }
 .feature-card {
@@ -374,7 +374,7 @@ h2.editorial em {
   transform: translateY(-2px);
 }
 .feature-well {
-  height: 228px;
+  aspect-ratio: 960 / 580;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   background: #08090e;
