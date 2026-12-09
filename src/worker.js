@@ -22,10 +22,6 @@ export default {
         const rest = pathname.slice("/updates/download/".length).split("/").filter(Boolean);
         return getDownload({ request, env, params: { path: rest }, waitUntil: ctx.waitUntil.bind(ctx) });
       }
-      if (pathname === "/changelog") {
-        const rewritten = new URL("/changelog.html", url.origin);
-        return env.ASSETS.fetch(new Request(rewritten.href, request));
-      }
       if (pathname === "/download") {
         return Response.redirect(`${url.origin}/#companion`, 302);
       }
