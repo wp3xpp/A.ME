@@ -16,6 +16,10 @@
     {
       "pattern": "amesh.dev",
       "custom_domain": true
+    },
+    {
+      "pattern": "www.amesh.dev",
+      "custom_domain": true
     }
   ],
   "observability": {
