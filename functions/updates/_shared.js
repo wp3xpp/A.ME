@@ -1,5 +1,5 @@
 const DEFAULT_REPO = "wp3xpp/A.ME";
-const ALLOWED_EXT = /\.(zip|dmg|AppImage|deb|exe|json|blockmap)$/i;
+const ALLOWED_EXT = /\.(zip|dmg|AppImage|deb|exe|json|blockmap|tar\.gz|gz)$/i;
 
 export function getRepo(env) {
   const configured = typeof env?.RELEASE_REPO === "string" ? env.RELEASE_REPO.trim() : "";

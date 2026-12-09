@@ -27,7 +27,7 @@ export default {
         return env.ASSETS.fetch(new Request(rewritten.href, request));
       }
       if (pathname === "/download") {
-        return Response.redirect(`${url.origin}/#download`, 302);
+        return Response.redirect(`${url.origin}/#companion`, 302);
       }
     }
 

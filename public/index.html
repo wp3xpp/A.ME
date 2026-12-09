@@ -13,7 +13,7 @@
   <meta property="og:description" content="One collaboration control plane for every coding agent across every machine you own." />
   <meta property="og:image" content="https://amesh.dev/assets/art/showcase-swarm.png" />
   <meta property="og:url" content="https://amesh.dev" />
-  <link rel="stylesheet" href="/styles.css?v=6" />
+  <link rel="stylesheet" href="/styles.css?v=8" />
 </head>
 <body>
   <header class="navigation">
@@ -26,11 +26,21 @@
         <nav class="nav-links" aria-label="Primary">
           <a href="#preview" data-i18n="navControlPlane">Control Plane</a>
           <a href="#inside" data-i18n="navInside">Inside A.ME</a>
+          <a href="#workflow-audit" data-i18n="navAudit">Workflow Audit</a>
           <a href="#companion" data-i18n="navCli">CLI &amp; Nodes</a>
           <a href="/changelog" data-i18n="navChangelog">Changelog</a>
         </nav>
+        <a href="https://github.com/wp3xpp/A.ME" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+        </a>
+        <a data-community="x" href="#" target="_blank" rel="noopener" class="icon-btn" aria-label="X" title="X" hidden>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a data-community="discord" href="#" target="_blank" rel="noopener" class="icon-btn" aria-label="Discord" title="Discord" hidden>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></svg>
+        </a>
         <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language">中文</button>
-        <a id="nav-download-btn" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64.dmg" class="btn-pill btn-pill-sm">
+        <a id="nav-download-btn" href="/updates/download/v0.1.2/A.ME-0.1.2-arm64.dmg" class="btn-pill btn-pill-sm">
           <span data-i18n="navDownload">Download</span>
           <span class="btn-arrow" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M9 7h8v8"/></svg>
@@ -48,6 +58,10 @@
         <div class="hero-emblem">
           <img src="/assets/logo.png" alt="A.ME" />
         </div>
+        <a href="#emergence" class="hero-announce">
+          <span class="announce-dot" aria-hidden="true"></span>
+          <span data-i18n="heroAnnounce">Real production log: 2 agents caught &amp; rolled back a 500 regression in 80s →</span>
+        </a>
         <h1 class="hero-title" data-i18n-html="heroTitle">
           Orchestrate Anything.<br />Run Everywhere.
         </h1>
@@ -56,17 +70,30 @@
           Meet the collaboration control plane built for coding agent swarms.
         </p>
         <div class="cta-ring">
-          <a id="primary-download-btn" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64.dmg" class="btn-pill">
+          <a id="primary-download-btn" href="/updates/download/v0.1.2/A.ME-0.1.2-arm64.dmg" class="btn-pill">
             <span id="hero-cta-label" data-i18n="heroCta">Download for macOS</span>
             <span class="btn-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
             </span>
           </a>
         </div>
-        <a href="#preview" class="hero-scroll">
-          <span data-i18n="heroScroll">A look inside</span>
-          <span aria-hidden="true">↓</span>
-        </a>
+        <p class="hero-trust" data-i18n="heroTrust">
+          Free to use · BYO Claude / Codex / Antigravity subscriptions · 100% local-first, zero cloud proxy
+        </p>
+        <div class="hero-meta-links">
+          <a href="#preview" class="hero-scroll">
+            <span data-i18n="heroScroll">A look inside</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <a href="https://github.com/wp3xpp/A.ME" target="_blank" rel="noopener" class="hero-scroll">
+            <span data-i18n="heroGithub">Star on GitHub ↗</span>
+          </a>
+          <span class="meta-sep" data-community-sep="discord" aria-hidden="true" hidden>·</span>
+          <a data-community="discord" href="#" target="_blank" rel="noopener" class="hero-scroll" hidden>
+            <span data-i18n="heroDiscord">Join Discord ↗</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -89,9 +116,9 @@
         </div>
 
         <div class="showcase-window">
-          <img class="showcase-slide active" data-slide-img="0" src="/assets/art/showcase-swarm.png?v=3" alt="A.ME Swarm Collaboration Control Plane" />
-          <img class="showcase-slide" data-slide-img="1" src="/assets/art/showcase-quota.png?v=3" alt="A.ME Cluster Hub and Live Model Quota Routing" loading="lazy" />
-          <img class="showcase-slide" data-slide-img="2" src="/assets/art/showcase-workspace.png?v=3" alt="A.ME Multi-Engine Workspace with Mermaid Diagrams and CLI" loading="lazy" />
+          <img class="showcase-slide active" data-slide-img="0" src="/assets/art/showcase-swarm.webp?v=7" alt="A.ME Swarm Collaboration Control Plane" decoding="async" />
+          <img class="showcase-slide" data-slide-img="1" src="/assets/art/showcase-quota.webp?v=7" alt="A.ME Cluster Hub and Live Model Quota Routing" loading="lazy" decoding="async" />
+          <img class="showcase-slide" data-slide-img="2" src="/assets/art/showcase-workspace.webp?v=7" alt="A.ME Multi-Engine Workspace with Mermaid Diagrams and CLI" loading="lazy" decoding="async" />
         </div>
 
         <div class="showcase-footer">
@@ -111,7 +138,7 @@
         <div class="inside-grid">
           <article class="feature-card">
             <div class="feature-well">
-              <img src="/assets/art/card-swarm.png?v=4" alt="Swarm Collaboration Control Plane close-up" loading="lazy" />
+              <img src="/assets/art/card-swarm.webp?v=7" alt="Swarm Collaboration Control Plane close-up" loading="lazy" decoding="async" />
             </div>
             <div class="feature-copy">
               <span class="feature-idx">01 / COLLABORATE</span>
@@ -122,7 +149,7 @@
 
           <article class="feature-card">
             <div class="feature-well">
-              <img src="/assets/art/card-automesh.png?v=4" alt="Out-of-the-Box Auto-Mesh Discovery and Pairing close-up" loading="lazy" />
+              <img src="/assets/art/card-automesh.webp?v=7" alt="Out-of-the-Box Auto-Mesh Discovery and Pairing close-up" loading="lazy" decoding="async" />
             </div>
             <div class="feature-copy">
               <span class="feature-idx">02 / AUTO-MESH</span>
@@ -133,7 +160,7 @@
 
           <article class="feature-card">
             <div class="feature-well">
-              <img src="/assets/art/card-quota.png?v=4" alt="Cross-Machine Quota Routing close-up" loading="lazy" />
+              <img src="/assets/art/card-quota.webp?v=7" alt="Cross-Machine Quota Routing close-up" loading="lazy" decoding="async" />
             </div>
             <div class="feature-copy">
               <span class="feature-idx">03 / ROUTE</span>
@@ -144,7 +171,7 @@
 
           <article class="feature-card">
             <div class="feature-well">
-              <img src="/assets/art/card-handoff.png?v=5" alt="Cross-Machine Shift Handoff and Native A2A External Client Invocation" loading="lazy" />
+              <img src="/assets/art/card-handoff.webp?v=7" alt="Cross-Machine Shift Handoff and Native A2A External Client Invocation" loading="lazy" decoding="async" />
             </div>
             <div class="feature-copy">
               <span class="feature-idx">04 / HANDOFF &amp; A2A</span>
@@ -259,6 +286,191 @@
       </div>
     </section>
 
+    <!-- 3.75. Project Workflow & Org Audit (#workflow-audit) -->
+    <section id="workflow-audit" class="section-band">
+      <div class="frame audit-section">
+        <div class="emergence-header">
+          <div>
+            <span class="eyebrow" data-i18n="waEyebrow">WORKFLOW &amp; ORG AUDIT · DESIGN THE SYSTEM</span>
+            <h2 class="editorial" data-i18n-html="waTitle">
+              Don't micromanage every PR.<br /><em>Evolve your agent org.</em>
+            </h2>
+          </div>
+          <div class="emergence-aside">
+            <p class="preview-lead" data-i18n="waLead">
+              Synthesize resident bots, A2A signals, worker runs, and GitHub Issue/PR velocity into a single read-only audit — uncover blind spots and apply org fixes in one click.
+            </p>
+            <div class="audit-tabs" role="tablist" aria-label="Workflow audit views">
+              <button type="button" class="audit-tab active" data-audit-tab="flow" data-i18n="waTabFlow">Flow &amp; Bottlenecks</button>
+              <button type="button" class="audit-tab" data-audit-tab="roles" data-i18n="waTabRoles">Role Health</button>
+              <button type="button" class="audit-tab" data-audit-tab="proposals" data-i18n="waTabProposals">1-Click Proposals</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="audit-board">
+          <div class="em-board-bar mono">
+            <div class="em-board-left">
+              <span class="audit-radar-dot" aria-hidden="true"></span>
+              <span data-i18n="waBoardTitle">PROJECT WORKFLOW AUDIT · 7-DAY EVIDENCE BUNDLE</span>
+            </div>
+            <span class="em-board-node" data-i18n="waBoardMeta">4 bots · 23 workers · 48 A2A · 98 PRs</span>
+          </div>
+
+          <!-- Pane 1: Flow & Bottlenecks -->
+          <div class="audit-pane active" data-audit-pane="flow">
+            <div class="audit-kpi-grid">
+              <div class="audit-kpi">
+                <span class="audit-kpi-label" data-i18n="waKpiClose">Median issue close</span>
+                <strong class="mono">83m</strong>
+              </div>
+              <div class="audit-kpi">
+                <span class="audit-kpi-label" data-i18n="waKpiFirstPass">First-pass PR rate</span>
+                <strong class="mono is-green">87%</strong>
+              </div>
+              <div class="audit-kpi">
+                <span class="audit-kpi-label" data-i18n="waKpiRework">Rework / patch PRs</span>
+                <strong class="mono is-amber">13 / 98</strong>
+              </div>
+              <div class="audit-kpi">
+                <span class="audit-kpi-label" data-i18n="waKpiWorkers">Worker runs / failed</span>
+                <strong class="mono">23 / 0</strong>
+              </div>
+            </div>
+
+            <div class="audit-pipeline">
+              <div class="audit-stage">
+                <div class="audit-stage-head">
+                  <span data-i18n="waSt1">Discover</span>
+                  <span class="audit-pill is-amber mono" data-i18n="waStWeak">WEAK</span>
+                </div>
+                <p data-i18n="waSt1Note">High issue intake, but polling skews across idle vs. busy chains.</p>
+              </div>
+              <div class="audit-stage">
+                <div class="audit-stage-head">
+                  <span data-i18n="waSt2">Contract</span>
+                  <span class="audit-pill is-amber mono" data-i18n="waStWeak">WEAK</span>
+                </div>
+                <p data-i18n="waSt2Note">Cross-module RPC contracts synced mid-flight, driving multi-PR rework.</p>
+              </div>
+              <div class="audit-stage">
+                <div class="audit-stage-head">
+                  <span data-i18n="waSt3">Implement</span>
+                  <span class="audit-pill is-green mono" data-i18n="waStHealthy">HEALTHY</span>
+                </div>
+                <p data-i18n="waSt3Note">23 parallel Codex &amp; Antigravity workers merged 98 PRs with 0 failures.</p>
+              </div>
+              <div class="audit-stage is-bottleneck">
+                <div class="audit-stage-head">
+                  <span data-i18n="waSt4">Verify / Release</span>
+                  <span class="audit-pill is-rose mono" data-i18n="waStBottleneck">BOTTLENECK</span>
+                </div>
+                <p data-i18n="waSt4Note">No serialized deploy lock or soak gate — stale PR overwrote live release.</p>
+              </div>
+              <div class="audit-stage">
+                <div class="audit-stage-head">
+                  <span data-i18n="waSt5">Observe / Close</span>
+                  <span class="audit-pill is-rose mono" data-i18n="waStBottleneck">BOTTLENECK</span>
+                </div>
+                <p data-i18n="waSt5Note">Ops alerts bypassed resident owner; 8 verified issues lingered unclosed.</p>
+              </div>
+            </div>
+
+            <div class="audit-verdict-strip">
+              <span class="em-badge is-rose mono" data-i18n="waVerdictTag">TOP BLIND SPOT</span>
+              <p data-i18n-html="waVerdictText">
+                Coding throughput is strong, but quality leaks at <strong>Verify &amp; Release</strong>: without a serialized deploy gate, defects reach production and force <code>@ops-watchdog</code> into hourly firefighting.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pane 2: Role Health Matrix -->
+          <div class="audit-pane" data-audit-pane="roles">
+            <div class="audit-role-grid">
+              <article class="audit-role-card">
+                <div class="audit-role-head">
+                  <strong class="mono">@core-swarm-owner</strong>
+                  <span class="audit-pill is-rose mono" data-i18n="waRoleOverloaded">OVERLOADED</span>
+                </div>
+                <p data-i18n="waRole1">Carried 74% of all workers (17/23) with zero direct A2A link to ops alerts — forcing manual forwarding on regressions.</p>
+              </article>
+              <article class="audit-role-card">
+                <div class="audit-role-head">
+                  <strong class="mono">@ops-watchdog</strong>
+                  <span class="audit-pill is-amber mono" data-i18n="waRoleLate">LATE-STAGE</span>
+                </div>
+                <p data-i18n="waRole2">Accurate hourly incident detection, but routed all 17 alerts to an ephemeral session and tuned host config without a rollback baseline.</p>
+              </article>
+              <article class="audit-role-card">
+                <div class="audit-role-head">
+                  <strong class="mono">@shadow-session</strong>
+                  <span class="audit-pill is-amber mono" data-i18n="waRoleOverlap">OVERLAPPING</span>
+                </div>
+                <p data-i18n="waRole3">Ephemeral session absorbed 23/48 A2A messages and deployed alongside the resident owner without a shared release lock.</p>
+              </article>
+              <article class="audit-role-card">
+                <div class="audit-role-head">
+                  <strong class="mono">@legacy-night-bot</strong>
+                  <span class="audit-pill is-dim mono" data-i18n="waRoleZombie">REDUNDANT</span>
+                </div>
+                <p data-i18n="waRole4">100% overlapping scope with the active chain owner; sitting in terminated state with 0 workers and 0 A2A activity.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pane 3: 1-Click Org Proposals -->
+          <div class="audit-pane" data-audit-pane="proposals">
+            <div class="audit-prop-list">
+              <article class="audit-prop-card">
+                <div class="audit-prop-copy">
+                  <div class="audit-prop-top">
+                    <span class="audit-pill is-green mono" data-i18n="waActAdd">+ ADD ROLE</span>
+                    <strong data-i18n="waProp1Title">Add Release &amp; E2E Gatekeeper</strong>
+                    <span class="audit-cron mono">*/30 * * * *</span>
+                  </div>
+                  <p data-i18n="waProp1Desc">Enforce serialized deploy locks, 10-minute pre-promotion soak checks, and auto-close verified issues after 1h clean telemetry.</p>
+                </div>
+                <button type="button" class="audit-apply-btn" data-audit-apply="p1" data-i18n="waBtnAdd">Create Resident Bot</button>
+              </article>
+
+              <article class="audit-prop-card">
+                <div class="audit-prop-copy">
+                  <div class="audit-prop-top">
+                    <span class="audit-pill is-amber mono" data-i18n="waActUpdate">✎ ADJUST BOUNDARY</span>
+                    <strong data-i18n="waProp2Title">Reroute ops-watchdog alerts &amp; rollback guardrail</strong>
+                  </div>
+                  <p data-i18n="waProp2Desc">Append direct chain-owner A2A routing rules to system prompt and require 15m p95 auto-rollback on host tuning changes.</p>
+                </div>
+                <button type="button" class="audit-apply-btn" data-audit-apply="p2" data-i18n="waBtnUpdate">Apply Update</button>
+              </article>
+
+              <article class="audit-prop-card">
+                <div class="audit-prop-copy">
+                  <div class="audit-prop-top">
+                    <span class="audit-pill is-rose mono" data-i18n="waActPause">⏸ PAUSE / MERGE</span>
+                    <strong data-i18n="waProp3Title">Retire zombie legacy-night-bot</strong>
+                  </div>
+                  <p data-i18n="waProp3Desc">Disable redundant schedules, archive the terminated slot, and consolidate night-shift polling under the active owner.</p>
+                </div>
+                <button type="button" class="audit-apply-btn is-danger" data-audit-apply="p3" data-i18n="waBtnPause">Pause &amp; Archive</button>
+              </article>
+            </div>
+          </div>
+
+          <div class="em-board-foot mono">
+            <span data-i18n="waFoot1">Read-only Plan mode · Zero code edits during audit</span>
+            <span class="em-stat-group">
+              <span data-i18n="waFoot2">GitHub + A2A telemetry</span>
+              <span>·</span>
+              <span data-i18n="waFoot3">History diffing</span>
+              <span>·</span>
+              <span data-i18n="waFoot4">1-click org actions</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 4. Companion CLI & Multi-Node Pairing (2-Column Split + Tilted Hardware Device) -->
     <section id="companion" class="section-band">
       <div class="frame companion-section">
@@ -274,7 +486,7 @@
             A.ME automatically syncs the bundled <code>mesh</code> CLI and AgentMesh Skill into Antigravity, Codex, and Claude Code — and updates seamlessly over Cloudflare Edge or your self-hosted Control Plane.
           </p>
 
-          <a id="dl-mac-arm64-dmg" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64.dmg" class="btn-pill">
+          <a id="dl-mac-arm64-dmg" href="/updates/download/v0.1.2/A.ME-0.1.2-arm64.dmg" class="btn-pill">
             <span data-i18n="dlDmgCta">Download for macOS (Apple Silicon)</span>
             <span class="btn-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
@@ -282,13 +494,24 @@
           </a>
 
           <div class="dl-secondary-row">
-            <a id="dl-mac-arm64-zip" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64-mac.zip" class="ghost-badge">
+            <a id="dl-mac-arm64-zip" href="/updates/download/v0.1.2/A.ME-0.1.2-arm64-mac.zip" class="ghost-badge">
               <span data-i18n="dlZip">Archive (.zip)</span>
             </a>
             <a href="/changelog" class="ghost-badge">
-              <span id="comp-ver-badge" class="mono">v0.1.1</span>
+              <span id="comp-ver-badge" class="mono">v0.1.2</span>
               <span data-i18n="dlChangelog">Changelog →</span>
             </a>
+            <a href="https://github.com/wp3xpp/A.ME/issues" target="_blank" rel="noopener" class="ghost-badge">
+              <span data-i18n="dlFeedback">Issues &amp; Feedback ↗</span>
+            </a>
+          </div>
+
+          <div class="linux-install-box">
+            <span class="linux-install-label mono" data-i18n="dlLinuxLabel">Linux / headless server node CLI</span>
+            <div class="code-line">
+              <code>curl -fsSL https://amesh.dev/install.sh | sh</code>
+              <button type="button" class="copy-btn" data-copy="curl -fsSL https://amesh.dev/install.sh | sh" data-i18n="copy">Copy</button>
+            </div>
           </div>
 
           <details class="checksum-details">
@@ -316,6 +539,7 @@
                   <button type="button" class="active" data-cli="transfer">transfer</button>
                   <button type="button" data-cli="discover">discover</button>
                   <button type="button" data-cli="join">join</button>
+                  <button type="button" data-cli="linux">linux</button>
                 </div>
                 <pre class="cli-pre mono" id="cli-output"></pre>
                 <div class="device-foot mono">
@@ -338,7 +562,7 @@
         </h2>
         <p data-i18n="closeSub">macOS Apple Silicon ready today · Built-in atomic updates via amesh.dev.</p>
         <div class="cta-ring">
-          <a id="final-download-btn" href="/updates/download/v0.1.1/A.ME-0.1.1-arm64.dmg" class="btn-pill">
+          <a id="final-download-btn" href="/updates/download/v0.1.2/A.ME-0.1.2-arm64.dmg" class="btn-pill">
             <span data-i18n="heroCta">Download for macOS</span>
             <span class="btn-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M9 7h8v8"/></svg>
@@ -358,14 +582,18 @@
       <div class="footer-links">
         <span>© 2026 A.ME · amesh.dev</span>
         <a href="/changelog" data-i18n="navChangelog">Changelog</a>
+        <a href="/install.sh">install.sh</a>
         <a href="/updates/latest.json">latest.json</a>
       </div>
       <div class="footer-links">
-        <a href="https://github.com/wp3xpp/A.ME/releases" target="_blank" rel="noopener">GitHub Releases ↗</a>
+        <a href="https://github.com/wp3xpp/A.ME" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/wp3xpp/A.ME/issues" target="_blank" rel="noopener" data-i18n="footerIssues">Issues ↗</a>
+        <a data-community="x" href="#" target="_blank" rel="noopener" hidden>X ↗</a>
+        <a data-community="discord" href="#" target="_blank" rel="noopener" hidden>Discord ↗</a>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js?v=6"></script>
+  <script src="/app.js?v=8"></script>
 </body>
 </html>

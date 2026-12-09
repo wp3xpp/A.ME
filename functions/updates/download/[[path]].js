@@ -3,6 +3,7 @@ import { getRepo, isSafeAssetFilename, isSafeTag } from "../_shared.js";
 function contentTypeFor(filename) {
   const lower = filename.toLowerCase();
   if (lower.endsWith(".zip")) return "application/zip";
+  if (lower.endsWith(".tar.gz") || lower.endsWith(".gz")) return "application/gzip";
   if (lower.endsWith(".dmg")) return "application/x-apple-diskimage";
   if (lower.endsWith(".json")) return "application/json; charset=utf-8";
   return "application/octet-stream";

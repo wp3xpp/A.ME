@@ -1,15 +1,27 @@
 (() => {
+  // Fill in your live X profile and permanent Discord invite URL when ready;
+  // header, hero, and footer buttons reveal automatically once non-empty.
+  const COMMUNITY_LINKS = {
+    x: "",
+    discord: "",
+  };
+
   const dict = {
     en: {
       navControlPlane: "Control Plane",
       navInside: "Inside A.ME",
+      navAudit: "Workflow Audit",
       navCli: "CLI & Nodes",
       navChangelog: "Changelog",
       navDownload: "Download",
+      heroAnnounce: "Real production log: 2 agents caught & rolled back a 500 regression in 80s →",
       heroTitle: "Orchestrate Anything.<br />Run Everywhere.",
       heroSub: "Unite Antigravity, Codex, and Claude Code across every machine you own.<br />Meet the collaboration control plane built for coding agent swarms.",
       heroCta: "Download for macOS",
+      heroTrust: "Free to use · BYO Claude / Codex / Antigravity subscriptions · 100% local-first, zero cloud proxy",
       heroScroll: "A look inside",
+      heroGithub: "Star on GitHub ↗",
+      heroDiscord: "Join Discord ↗",
       previewTitle: "One control plane.<br /><em>A whole swarm in sync.</em>",
       previewLead: "From dispatching parallel worktree waves to tracking live A2A signals and model quotas, keep every machine and every agent connected.",
       tab0: "Control Plane",
@@ -41,6 +53,58 @@
       emFoot2: "0 human prompts",
       emFoot3: "Recovered in 80s",
       emFoot4: "Native A2A protocol",
+      waEyebrow: "WORKFLOW & ORG AUDIT · DESIGN THE SYSTEM",
+      waTitle: "Don't micromanage every PR.<br /><em>Evolve your agent org.</em>",
+      waLead: "Synthesize resident bots, A2A signals, worker runs, and GitHub Issue/PR velocity into a single read-only audit — uncover blind spots and apply org fixes in one click.",
+      waTabFlow: "Flow & Bottlenecks",
+      waTabRoles: "Role Health",
+      waTabProposals: "1-Click Proposals",
+      waBoardTitle: "PROJECT WORKFLOW AUDIT · 7-DAY EVIDENCE BUNDLE",
+      waBoardMeta: "4 bots · 23 workers · 48 A2A · 98 PRs",
+      waKpiClose: "Median issue close",
+      waKpiFirstPass: "First-pass PR rate",
+      waKpiRework: "Rework / patch PRs",
+      waKpiWorkers: "Worker runs / failed",
+      waSt1: "Discover",
+      waSt2: "Contract",
+      waSt3: "Implement",
+      waSt4: "Verify / Release",
+      waSt5: "Observe / Close",
+      waStHealthy: "HEALTHY",
+      waStWeak: "WEAK",
+      waStBottleneck: "BOTTLENECK",
+      waSt1Note: "High issue intake, but polling skews across idle vs. busy chains.",
+      waSt2Note: "Cross-module RPC contracts synced mid-flight, driving multi-PR rework.",
+      waSt3Note: "23 parallel Codex & Antigravity workers merged 98 PRs with 0 failures.",
+      waSt4Note: "No serialized deploy lock or soak gate — stale PR overwrote live release.",
+      waSt5Note: "Ops alerts bypassed resident owner; 8 verified issues lingered unclosed.",
+      waVerdictTag: "TOP BLIND SPOT",
+      waVerdictText: "Coding throughput is strong, but quality leaks at <strong>Verify &amp; Release</strong>: without a serialized deploy gate, defects reach production and force <code>@ops-watchdog</code> into hourly firefighting.",
+      waRoleOverloaded: "OVERLOADED",
+      waRoleLate: "LATE-STAGE",
+      waRoleOverlap: "OVERLAPPING",
+      waRoleZombie: "REDUNDANT",
+      waRole1: "Carried 74% of all workers (17/23) with zero direct A2A link to ops alerts — forcing manual forwarding on regressions.",
+      waRole2: "Accurate hourly incident detection, but routed all 17 alerts to an ephemeral session and tuned host config without a rollback baseline.",
+      waRole3: "Ephemeral session absorbed 23/48 A2A messages and deployed alongside the resident owner without a shared release lock.",
+      waRole4: "100% overlapping scope with the active chain owner; sitting in terminated state with 0 workers and 0 A2A activity.",
+      waActAdd: "+ ADD ROLE",
+      waActUpdate: "✎ ADJUST BOUNDARY",
+      waActPause: "⏸ PAUSE / MERGE",
+      waProp1Title: "Add Release & E2E Gatekeeper",
+      waProp1Desc: "Enforce serialized deploy locks, 10-minute pre-promotion soak checks, and auto-close verified issues after 1h clean telemetry.",
+      waProp2Title: "Reroute ops-watchdog alerts & rollback guardrail",
+      waProp2Desc: "Append direct chain-owner A2A routing rules to system prompt and require 15m p95 auto-rollback on host tuning changes.",
+      waProp3Title: "Retire zombie legacy-night-bot",
+      waProp3Desc: "Disable redundant schedules, archive the terminated slot, and consolidate night-shift polling under the active owner.",
+      waBtnAdd: "Create Resident Bot",
+      waBtnUpdate: "Apply Update",
+      waBtnPause: "Pause & Archive",
+      waBtnDone: "✓ Applied",
+      waFoot1: "Read-only Plan mode · Zero code edits during audit",
+      waFoot2: "GitHub + A2A telemetry",
+      waFoot3: "History diffing",
+      waFoot4: "1-click org actions",
       compEyebrow: "THE MESH CLI & MULTI-NODE",
       compTitle: "Start on one Mac.<br /><em>Scale to every host.</em>",
       compLead: "Pair your MacBook, always-on Mac mini, and Linux servers over LAN or Tailscale in one command.",
@@ -48,7 +112,10 @@
       dlDmgCta: "Download for macOS (Apple Silicon)",
       dlZip: "Archive (.zip)",
       dlChangelog: "Changelog →",
+      dlFeedback: "Issues & Feedback ↗",
+      dlLinuxLabel: "Linux / headless server node CLI",
       dlVerifyToggle: "First-launch Gatekeeper command & SHA-256",
+      footerIssues: "Issues ↗",
       closeEyebrow: "BUILT FOR PARALLEL ENGINEERING",
       closeTitle: "Your next build<br />starts <em>with A.ME.</em>",
       closeSub: "macOS Apple Silicon ready today · Built-in atomic updates via amesh.dev.",
@@ -62,13 +129,18 @@
     zh: {
       navControlPlane: "协作控制面",
       navInside: "核心能力",
+      navAudit: "工作流诊断",
       navCli: "命令行与组网",
       navChangelog: "更新日志",
       navDownload: "下载客户端",
+      heroAnnounce: "真实生产记录：两个 Agent 80 秒自主发现并回滚线上 500 事故 →",
       heroTitle: "多机编排。<br />全速并行。",
       heroSub: "把你每台机器上的 Antigravity、Codex 与 Claude Code 织成一张算力网。<br />为多 Agent 蜂群协作打造的桌面控制面。",
       heroCta: "下载 macOS 版",
+      heroTrust: "免费使用 · 复用已有 Claude / Codex / Antigravity 订阅 · 100% 本地优先，代码与 Token 不上云",
       heroScroll: "一探究竟",
+      heroGithub: "GitHub 仓库 ↗",
+      heroDiscord: "加入 Discord ↗",
       previewTitle: "一座协作控制面。<br /><em>让整支蜂群同频推进。</em>",
       previewLead: "从派发并行 Git worktree 波次，到实时追踪 A2A 消息流与跨机模型额度，一屏掌控所有机器与 Agent。",
       tab0: "协作控制面",
@@ -100,6 +172,58 @@
       emFoot2: "0 次人工介入",
       emFoot3: "80 秒自动止血",
       emFoot4: "原生 A2A 协议",
+      waEyebrow: "工作流与组织诊断 · 优化系统而非盯代码",
+      waTitle: "别再逐行盯代码。<br /><em>去进化你的 Agent 组织。</em>",
+      waLead: "自动汇总常驻 Bot、A2A 协作记录、Worker 执行与 GitHub Issue/PR 流转，评估角色设置是否合理、揪出流程盲区，并一键落地增删改角色提案。",
+      waTabFlow: "流程效率与瓶颈",
+      waTabRoles: "角色健康矩阵",
+      waTabProposals: "一键组织重构",
+      waBoardTitle: "项目工作流诊断 · 7 天真实证据包",
+      waBoardMeta: "4 常驻 Bot · 23 次 Worker · 48 条 A2A · 98 PR",
+      waKpiClose: "中位关单耗时",
+      waKpiFirstPass: "PR 首次通过率",
+      waKpiRework: "返工 / 补丁 PR",
+      waKpiWorkers: "Worker 执行 / 失败",
+      waSt1: "发现与分诊",
+      waSt2: "跨链契约",
+      waSt3: "并行实现",
+      waSt4: "验证与发布",
+      waSt5: "观测与关单",
+      waStHealthy: "健康",
+      waStWeak: "薄弱",
+      waStBottleneck: "最大瓶颈",
+      waSt1Note: "高频巡检建单快，但各链队列冷热不均，闲置 Bot 仍在 10 分钟空转。",
+      waSt2Note: "共享 RPC 契约开发到一半才对齐，导致多单出现 3–4 个返工 PR。",
+      waSt3Note: "23 次 Codex 与 Antigravity 并行 Worker 零失败，7 天合并 98 个 PR。",
+      waSt4Note: "缺少串行发布锁与上线前浸泡门禁，滞后验证任务直接覆盖线上版本。",
+      waSt5Note: "运维告警绕过常驻 Owner，8 个自动验收通过的高优单滞留未关单。",
+      waVerdictTag: "核心盲区",
+      waVerdictText: "编码吞吐极强，但质量在 <strong>验证与发布</strong> 严重泄漏：缺少发布锁与浸泡门禁，导致故障穿透到线上、倒逼 <code>@ops-watchdog</code> 整点救火。",
+      waRoleOverloaded: "严重过载",
+      waRoleLate: "偏后置救火",
+      waRoleOverlap: "职责重叠",
+      waRoleZombie: "僵尸冗余",
+      waRole1: "独自承担 74% 的 Worker（17/23），却与运维 Bot 零 A2A 直连，线上异常全靠人工转发。",
+      waRole2: "整点故障定位精准，但 17 条告警全部单线发给临时会话，且热改宿主机参数缺少回退基线。",
+      waRole3: "临时会话实质充当了「影子总控」（收 23/48 条 A2A），与常驻 Owner 无锁并行发版引发覆盖事故。",
+      waRole4: "与现役 Owner 职责 100% 重叠，已处于 Killed 僵尸态、0 产出且污染常驻花名册。",
+      waActAdd: "+ 增设角色",
+      waActUpdate: "✎ 调整边界",
+      waActPause: "⏸ 精简 / 暂停",
+      waProp1Title: "新增「Release & E2E Gatekeeper」统一发布门禁官",
+      waProp1Desc: "建立串行发布锁、10 分钟上线前浸泡与查询基线校验，并对线上稳态满 1 小时的自动验收单自动关单。",
+      waProp2Title: "重构运维 Bot 告警路由并加 15 分钟自动回滚护栏",
+      waProp2Desc: "直接追加按链直达常驻 Owner 的 A2A 路由规则，宿主机参数调优后 p95 恶化超 30% 自动回退。",
+      waProp3Title: "下线僵尸 Bot「legacy-night-bot」并收口夜间值守",
+      waProp3Desc: "停用重复定时任务、归档僵尸槽位，并降低低负载 Owner 轮询频率以承接公共跨链任务。",
+      waBtnAdd: "一键创建常驻 Bot",
+      waBtnUpdate: "应用职责更新",
+      waBtnPause: "暂停并归档",
+      waBtnDone: "✓ 已落地",
+      waFoot1: "Plan 只读模式 · 诊断全程不改一行代码",
+      waFoot2: "GitHub + A2A 全量证据",
+      waFoot3: "历史趋势对比",
+      waFoot4: "组织方案一键落地",
       compEyebrow: "MESH 命令行与多机扩展",
       compTitle: "从一台 Mac 起步。<br /><em>扩展至你的每一台主机。</em>",
       compLead: "一条配对命令，即可通过局域网或 Tailscale 将 MacBook、常驻 Mac mini 与 Linux 机器连成集群。",
@@ -107,7 +231,10 @@
       dlDmgCta: "下载 macOS 版 (Apple Silicon)",
       dlZip: "下载 .zip 归档",
       dlChangelog: "更新日志 →",
+      dlFeedback: "问题反馈 ↗",
+      dlLinuxLabel: "Linux / 无头服务器节点一键安装",
       dlVerifyToggle: "首次打开命令与 SHA-256 校验值",
+      footerIssues: "问题反馈 ↗",
       closeEyebrow: "为多机并行研发而生",
       closeTitle: "下一次交付，<br />从 <em>A.ME</em> 开始。",
       closeSub: "现已支持 macOS Apple Silicon · 通过 amesh.dev 全球边缘自动原子更新。",
@@ -124,6 +251,7 @@
     transfer: `<span style="color:#ff5e7e">$</span> mesh transfer swarm-lead --node "Mac mini" \\\n    --prompt "Continue backend issues overnight"\n\n<span style="color:#34d399">✓</span> Stopped laptop run (worktree preserved)\n<span style="color:#34d399">✓</span> Synced context &amp; cron → <strong style="color:#fff">Mac mini</strong>\n<span style="color:#34d399">✓</span> Native A2A live · MacBook ⇄ Mac mini`,
     discover: `<span style="color:#ff5e7e">$</span> mesh discover --json\n{\n  "hint": "<span style="color:#34d399">Mac mini · AGY 96%, Codex 88%</span>",\n  "nodes": [\n    { "node": "Mac mini", "slots": "2/10", "up": true },\n    { "node": "MacBook",  "slots": "1/10", "mode": "collab" },\n    { "node": "Linux-01", "slots": "1/10", "up": true }\n  ]\n}`,
     join: `<span style="color:#ff5e7e">$</span> mesh join --control http://192.168.5.217:7878 \\\n    --token join_8f2a...c91d --name "Mac mini"\n\n<span style="color:#34d399">✓</span> Authenticated &amp; paired to cluster\n<span style="color:#34d399">✓</span> Probed engines: Antigravity (96%), Codex (88%)\n<span style="color:#34d399">✓</span> Detached node online · ready for swarms`,
+    linux: `<span style="color:#ff5e7e">$</span> curl -fsSL https://amesh.dev/install.sh | sh\n<span style="color:#34d399">✓</span> Installed mesh (linux/x64) → ~/.local/bin/mesh\n\n<span style="color:#ff5e7e">$</span> mesh join --control http://100.64.0.12:7878 \\\n    --token join_8f2a...c91d --name "Linux-01"\n<span style="color:#34d399">✓</span> Headless node online over Tailscale · 0 ports exposed`,
   };
 
   let lang = (() => {
@@ -153,10 +281,25 @@
     if (cap) cap.textContent = t[`slideCap${currentSlide}`] || "";
     const btn = document.getElementById("lang-toggle");
     if (btn) btn.textContent = next === "zh" ? "EN" : "中文";
+    document.querySelectorAll("[data-audit-apply].is-done").forEach(el => {
+      el.textContent = t.waBtnDone;
+    });
   }
 
   applyLang(lang);
   document.getElementById("lang-toggle")?.addEventListener("click", () => applyLang(lang === "zh" ? "en" : "zh"));
+
+  // Wire optional community links (X / Discord) when configured
+  for (const [key, url] of Object.entries(COMMUNITY_LINKS)) {
+    if (!url) continue;
+    document.querySelectorAll(`[data-community="${key}"]`).forEach(el => {
+      el.setAttribute("href", url);
+      el.hidden = false;
+    });
+    document.querySelectorAll(`[data-community-sep="${key}"]`).forEach(el => {
+      el.hidden = false;
+    });
+  }
 
   // Showcase 3-tab switcher
   const tabButtons = Array.from(document.querySelectorAll("[data-slide]"));
@@ -207,6 +350,25 @@
       });
     });
   }
+
+  // Workflow Audit interactive tabs & 1-click preview buttons
+  const auditTabs = Array.from(document.querySelectorAll("[data-audit-tab]"));
+  const auditPanes = Array.from(document.querySelectorAll("[data-audit-pane]"));
+  auditTabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      const target = tab.getAttribute("data-audit-tab");
+      auditTabs.forEach(t => t.classList.toggle("active", t === tab));
+      auditPanes.forEach(p => p.classList.toggle("active", p.getAttribute("data-audit-pane") === target));
+    });
+  });
+  document.querySelectorAll("[data-audit-apply]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const applied = btn.classList.toggle("is-done");
+      btn.closest(".audit-prop-card")?.classList.toggle("is-applied", applied);
+      const key = btn.getAttribute("data-i18n");
+      btn.textContent = applied ? dict[lang].waBtnDone : (key ? dict[lang][key] : "");
+    });
+  });
 
   function wireCopy(btn, getText) {
     btn.addEventListener("click", async () => {
